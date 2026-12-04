@@ -1,3 +1,8 @@
+import 'package:flutter/material.dart';
+
+import '../domain/usuaris.dart';
+import 'usuari_card.dart';
+
 class LlistatLlargScreen extends StatelessWidget {
   const LlistatLlargScreen({super.key, this.mostrarAppBar = true});
 
