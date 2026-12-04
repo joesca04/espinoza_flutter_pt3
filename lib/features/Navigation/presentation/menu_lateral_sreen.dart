@@ -27,7 +27,21 @@ class _MenuLateralScreenState extends State<MenuLateralScreen> {
       case 1:
         return const LlistatLlargScreen(mostrarAppBar: false);
       default:
-        return const Center(child: Text('Pantalla perfil')); // provisional
+        return Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              CircleAvatar(
+                radius: 36,
+                backgroundColor: Theme.of(context).colorScheme.primaryContainer,
+                child: const Icon(Icons.person, size: 40),
+              ),
+              const SizedBox(height: 16),
+              Text('Pantalla perfil',
+                  style: Theme.of(context).textTheme.titleMedium),
+            ],
+          ),
+        );
     }
   }
 
