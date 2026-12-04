@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../navigation/presentation/menu_lateral_screen.dart';
-import '../../navigation/presentation/barra_navigacio_screen.dart';
+import '../../Navigation/menu_lateral_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -17,9 +16,11 @@ class HomeScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              // Missatge de simulació
               const Text('Carregant dades...', style: TextStyle(fontSize: 24)),
               const SizedBox(height: 32),
 
+              // pushReplacement: no es pot tornar a la pantalla principal
               FilledButton(
                 onPressed: () {
                   Navigator.pushReplacement(
@@ -30,19 +31,6 @@ class HomeScreen extends StatelessWidget {
                   );
                 },
                 child: const Text('Menú lateral'),
-              ),
-              const SizedBox(height: 16),
-
-              FilledButton(
-                onPressed: () {
-                  Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => const BottomNavScreen(),
-                    ),
-                  );
-                },
-                child: const Text('Barra inferior de navegació'),
               ),
             ],
           ),
