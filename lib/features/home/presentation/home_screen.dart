@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../usuaris/presentation/llistat_curt_screen.dart';
-import '../../usuaris/presentation/llistat_llarg_screen.dart';
+import '../../navigation/presentation/menu_lateral_screen.dart';
+import '../../navigation/presentation/barra_navigacio_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -17,38 +17,32 @@ class HomeScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Missatge de hola
-              const Text(
-                'Hola',
-                style: TextStyle(fontSize: 24),
-              ),
+              const Text('Carregant dades...', style: TextStyle(fontSize: 24)),
               const SizedBox(height: 32),
 
-              // Botn llistat curt
-              ElevatedButton(
+              FilledButton(
                 onPressed: () {
-                  Navigator.push(
+                  Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const LlistatCurtScreen(),
+                      builder: (context) => const MenuLateralScreen(),
                     ),
                   );
                 },
-                child: const Text('Llistat curt'),
+                child: const Text('Menú lateral'),
               ),
               const SizedBox(height: 16),
 
-              // Boton llistat llarg
-              ElevatedButton(
+              FilledButton(
                 onPressed: () {
-                  Navigator.push(
+                  Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const LlistatLlargScreen(),
+                      builder: (context) => const BottomNavScreen(),
                     ),
                   );
                 },
-                child: const Text('Llistat llarg'),
+                child: const Text('Barra inferior de navegació'),
               ),
             ],
           ),
