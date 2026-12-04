@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../Navigation/menu_lateral_screen.dart';
+import '../../navigation/presentation/menu_lateral_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
