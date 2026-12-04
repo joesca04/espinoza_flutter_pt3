@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../usuaris/presentation/llistat_llarg_screen.dart';
+import '../../usuaris/presentation/llistat_llarg_screen.dart';
 
 class BottomNavScreen extends StatefulWidget {
   const BottomNavScreen({super.key});
@@ -13,6 +13,7 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
   int _index = 0;
 
   static const _titles = ['Inici', 'Llistat', 'Perfil'];
+
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +40,7 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
               ],
             ),
           ),
-          LlistatLlargScreen(), // Mostrem la llista llarga sense AppBar
+          const LlistatLlargScreen(mostrarAppBar: false),
           Center(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -64,7 +65,7 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
           ),
         ],
       ),
-      bottomNavigationBar: NavigationBar(
+        bottomNavigationBar: NavigationBar(
         selectedIndex: _index,
         onDestinationSelected: (value) => setState(() => _index = value),
         destinations: const [
@@ -74,14 +75,14 @@ class _BottomNavScreenState extends State<BottomNavScreen> {
             label: 'Inici',
           ),
           NavigationDestination(
-            icon: Icon(Icons.search),
-            selectedIcon: Icon(Icons.search),
-            label: 'Cerca',
+            icon: Icon(Icons.list_outlined),
+            selectedIcon: Icon(Icons.list),
+            label: 'Llistat',
           ),
           NavigationDestination(
-            icon: Icon(Icons.settings_outlined),
-            selectedIcon: Icon(Icons.settings),
-            label: 'Config',
+            icon: Icon(Icons.person_outline),
+            selectedIcon: Icon(Icons.person),
+            label: 'Perfil',
           ),
         ],
       ),
