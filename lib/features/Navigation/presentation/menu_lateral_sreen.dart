@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../usuaris/presentation/llistat_llarg_screen.dart';
 
 class MenuLateralScreen extends StatefulWidget {
   const MenuLateralScreen({super.key});
