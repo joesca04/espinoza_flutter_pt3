@@ -25,7 +25,7 @@ class _MenuLateralScreenState extends State<MenuLateralScreen> {
           child: Text('Pantalla inici', style: TextStyle(fontSize: 24)),
         );
       case 1:
-        return const Center(child: Text('Pantalla llistat')); // provisional
+        return const LlistatLlargScreen(mostrarAppBar: false);
       default:
         return const Center(child: Text('Pantalla perfil')); // provisional
     }
