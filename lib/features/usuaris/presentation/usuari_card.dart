@@ -10,15 +10,7 @@ class UsuariCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: () {
-          //al hacer click
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text('Has seleccionat: ${usuari.nom}')),
-          );
-        },
-        child: Padding(
+      child: Padding(
           padding: const EdgeInsets.all(16.0),
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -35,7 +27,6 @@ class UsuariCard extends StatelessWidget {
               Text(usuari.email),
             ],
           ),
-        ),
       ),
     );
   }
